@@ -1,0 +1,675 @@
+# WP oOS Documentation Index
+
+**Last Updated:** December 25, 2025  
+**Plugin Version:** 1.1.0  
+**MCP Version:** 2024-11-05
+
+This document provides a comprehensive index of all documentation available for the Open Operator System (WP oOS) plugin.
+
+**Total Documentation:** 539+ files (518+ in docs/ folder, 16 essential files in root)
+
+> **📌 DECEMBER 25, 2025 UPDATE**: Complete codebase review performed - Full PHP/JS linting, security scan, architecture assessment. Overall grade A- (92/100) - Production Ready. See [Comprehensive Code Review](implementation-history/2025/code-reviews/COMPREHENSIVE_CODE_REVIEW_2025-12-25.md) and [Summary](implementation-history/2025/code-reviews/CODE_REVIEW_SUMMARY_2025-12-25.md) for details.
+
+> **📌 DECEMBER 24, 2025 UPDATE**: Comprehensive code review completed - Version and tool count inconsistencies fixed, documentation updated. See [Code Review Summary](implementation-history/2025/code-reviews/CODE_REVIEW_SUMMARY_2025-12-24.md) for details.
+
+> **📌 DECEMBER 23, 2025 UPDATE**: Weekly commits summary added - Complete consolidation of all changes from December 16-23, 2025 with ZERO information loss.
+
+---
+
+## 🆕 Weekly Summaries ⭐ **LATEST UPDATES**
+
+### Weekly Commits Summary (December 16-23, 2025)
+Comprehensive consolidation of all commits and changes from the past week:
+
+- **[WEEKLY_COMMITS_SUMMARY_2025-12-23.md](implementation-history/2025/WEEKLY_COMMITS_SUMMARY_2025-12-23.md)** ⭐ **NEW (Dec 23)**
+  - **COMPLETE WEEKLY REVIEW** of all commits from December 16-23, 2025
+  - Primary PR #2364: Profession model architecture improvements
+  - 2 commits reviewed, 300+ files changed, ~100,000 lines
+  - Major changes: Profession test model re-architecture, model settings merge fix
+  - New features: 6 AI integrations (Gemini Geospatial, OpenAI Batch, Moderation, GPT-5.2, GPT-Image-1.5, Symfony Process)
+  - Bug fixes: 11 major fixes (async tools, SSE streaming, chat UI, security)
+  - Documentation: Status updates, consolidation, organization (549 files)
+  - Code quality: Improved to 98/100 (97.5% issue reduction)
+  - Testing: 40+ new test cases, comprehensive coverage
+  - Breaking changes: Pro tool reorganization (6 tools moved)
+  - Migration guide included
+  - Statistics and next steps documented
+  - Zero information loss - everything preserved
+
+---
+
+## 🆕 Master Consolidation Documents (December 20-22, 2025) ⭐ **START HERE**
+
+### Complete Consolidation
+Comprehensive consolidation of ALL fixes, summaries, code reviews, and improvements from 2025:
+
+- **[CONSOLIDATED_IMPLEMENTATION_SUMMARIES_2025.md](implementation-history/2025/summaries/CONSOLIDATED_IMPLEMENTATION_SUMMARIES_2025.md)** ⭐ **NEW (Dec 22)**
+  - **CENTRAL INDEX** of all major implementations, fixes, and improvements completed in 2025
+  - Quick navigation to all feature implementations, API enhancements, bug fixes
+  - Includes Gemini Geospatial, OpenAI Batch/Moderation, IGCSE Teams, code quality improvements
+  - Complete cross-references to detailed implementation documents
+  - Statistics and quality metrics summary
+  - [2025 Implementation History Index](implementation-history/2025/INDEX.md) - Directory structure navigation
+
+- **[MASTER_CONSOLIDATION_2025.md](implementation-history/2025/summaries/MASTER_CONSOLIDATION_2025.md)** ⭐ **PRIMARY REFERENCE (Dec 20)**
+  - **SINGLE SOURCE OF TRUTH** for all 2025 work
+  - Complete consolidation of 55+ source documents
+  - Zero information loss - everything preserved
+  - Organized by: Code Reviews, Fixes, Features, Security, Testing
+  - 1,000+ lines, comprehensive reference
+  - Cross-references to all original documents
+
+- **[CONSOLIDATION_MAP.md](implementation-history/2025/summaries/CONSOLIDATION_MAP.md)** ⭐ **NAVIGATION GUIDE**
+  - Detailed map showing what was consolidated from where
+  - Section-by-section source document mapping
+  - Verification checklist ensuring zero information loss
+  - Document relationship diagrams
+  - Usage guidelines for finding information
+
+**What's Consolidated:**
+- ✅ All 5 December 2025 code reviews (CODE_REVIEW_2025-12-*.md)
+- ✅ IMPROVEMENTS_SUMMARY.md (Dec 19, A grade 98/100)
+- ✅ CONSOLIDATED_BUGS_AND_FIXES.md (689 lines, all bugs)
+- ✅ CONSOLIDATED_SESSION_SUMMARIES.md (469 lines, all sessions)
+- ✅ All fix documentation from docs/ and docs/fixes/
+- ✅ References to 87 archived summaries
+- ✅ Security, testing, performance information
+- ✅ Pro addon tools (38 tools documented)
+- ✅ GPT-5.2 model family (6 variants)
+
+**Key Achievements in 2025:**
+- Overall Quality Score: 98/100 (Excellent)
+- Code Standards: 96% reduction in violations (20,000+ → <1,000)
+- Security: 100/100 (zero critical vulnerabilities)
+- Documentation: 535+ files (100/100 quality score)
+- Testing: 504 test files, ~70% coverage
+
+---
+
+---
+
+## 🆕 Project Management System Documentation (December 24, 2025) ⭐ **NEW**
+
+### Comprehensive Project Management Gap Analysis and Strategy
+Complete review and enhancement of project management capabilities for the WP oOS repository:
+
+- **[PROJECT_MANAGEMENT_GAP_ANALYSIS.md](PROJECT_MANAGEMENT_GAP_ANALYSIS.md)** ⭐ **NEW (Dec 24)**
+  - Comprehensive gap analysis of internal WordPress PM features and GitHub repository management
+  - 14 identified gaps with priority-based recommendations and effort estimates
+  - 4-phase implementation roadmap (13-17 business days)
+  - Success metrics and ROI analysis
+
+- **[ROADMAP.md](ROADMAP.md)** ⭐ **NEW (Dec 24)**
+  - Public product roadmap with vision and strategic direction
+  - Release planning through v2.0.0 (Sep 2026) and beyond
+  - Community priority tracking and 2026 release calendar
+
+- **[MILESTONE_STRATEGY.md](MILESTONE_STRATEGY.md)** ⭐ **NEW (Dec 24)**
+  - Milestone management strategy for release planning
+  - Complete milestone lifecycle and automation integration
+
+- **[LABEL_STRATEGY.md](LABEL_STRATEGY.md)** ⭐ **NEW (Dec 24)**
+  - Complete label taxonomy: 50 labels across 7 categories
+  - Automatic labeling workflows and integration with GitHub Projects
+
+- **[RELEASE_PROCESS.md](RELEASE_PROCESS.md)** ⭐ **NEW (Dec 24)**
+  - Complete release management process with checklists
+  - Emergency hotfix and rollback procedures
+
+## 🆕 Latest Additions (December 20, 2025)
+
+### Documentation Status Updates (CURRENT) ⭐ **NEW**
+Comprehensive review and update of documentation completion status across repository:
+
+- **[DOCUMENTATION_UPDATE_STATUS_2025-12-20.md](implementation-history/2025/documentation/DOCUMENTATION_UPDATE_STATUS_2025-12-20.md)** ⭐ **NEW**
+  - Systematic tracking document for reviewing all 549 documentation files
+  - Progress tracker: 10 of 549 documents updated (1.8%)
+  - Prioritized 5-tier review structure
+  - Completion methodology documented
+  - Quality score improvements tracked (95→98/100)
+  
+- **Updated Documentation Files (December 20, 2025):**
+  - [GAP_ANALYSIS_EXECUTIVE_SUMMARY.md](implementation-history/2025/summaries/GAP_ANALYSIS_EXECUTIVE_SUMMARY.md) - Marked 4 of 5 high-priority gaps complete
+  - [ACTION_ITEMS.md](implementation-history/2025/summaries/ACTION_ITEMS.md) - Output escaping, input sanitization, JSDoc marked complete
+  - [QUICK_WINS_GAP_FIXES.md](implementation-history/2025/summaries/QUICK_WINS_GAP_FIXES.md) - CI/CD gates, error documentation complete
+  - [PLUGIN_GAP_ANALYSIS.md](implementation-history/2025/summaries/PLUGIN_GAP_ANALYSIS.md) - PHP and JavaScript sections marked resolved
+  - [REMAINING_ISSUES.md](implementation-history/2025/summaries/REMAINING_ISSUES.md) - 97.5% PHPCS reduction documented
+  - [CONSOLIDATED_BUGS_AND_FIXES.md](implementation-history/2025/summaries/CONSOLIDATED_BUGS_AND_FIXES.md) - Status updated to 98/100
+  - README.md - Tool count corrected (71→95 core, 109→133 total)
+  - CHANGELOG.md - Gemini integration and documentation updates added
+
+**Key Updates Documented:**
+- ✅ Output escaping: 66 systematic fixes completed
+- ✅ CI/CD quality gates: GitHub Actions with PHPCS, ESLint, PHPUnit, CodeQL
+- ✅ Security scanning: CodeQL active
+- ✅ Input sanitization: Security score 100/100
+- ✅ JavaScript documentation: JSDoc added, ESLint passing
+- ✅ CodeSniffer: 97.5% reduction (4,410 → ~40 issues)
+- ✅ Tool count methodology: Validated variants counted as same tool
+
+### Gemini API Integration Gap Analysis (December 20, 2025)
+Comprehensive analysis and documentation of Gemini integration capabilities:
+
+- **[GEMINI_INTEGRATION_GAP_ANALYSIS.md](features/ai-providers/gemini/GEMINI_INTEGRATION_GAP_ANALYSIS.md)** ⭐ **NEW**
+  - 14 enhancement opportunities identified across 5 categories
+  - Missing API endpoints: Batch embeddings, context caching, thinking mode
+  - Incomplete features: Enhanced image editing with masks, video analysis
+  - Tool enhancements and developer experience improvements
+  - Cost savings potential: 68% with context caching
+
+- **[GEMINI_INTEGRATION_EXECUTIVE_SUMMARY.md](features/ai-providers/gemini/GEMINI_INTEGRATION_EXECUTIVE_SUMMARY.md)** ⭐ **NEW**
+  - Current state: 15 of 30 major endpoints implemented (50%)
+  - Top 5 enhancement opportunities with ROI analysis
+  - Implementation roadmap with 4 phases (78-108 hours)
+  - Cost savings analysis and production recommendations
+
+- **Related Gemini Documentation:**
+  - [GEMINI_CAPABILITIES_MATRIX.md](reference/api/gemini/GEMINI_CAPABILITIES_MATRIX.md) - Feature comparison matrix
+  - [GEMINI_INTEGRATION_ANALYSIS_INDEX.md](features/ai-providers/gemini/GEMINI_INTEGRATION_ANALYSIS_INDEX.md) - Navigation guide
+  - [GEMINI_OPENAI_TOOLS_ARCHITECTURE.md](features/ai-providers/gemini/GEMINI_OPENAI_TOOLS_ARCHITECTURE.md) - Architecture docs
+  - [GEMINI_TOOL_SANITIZATION_FIX.md](implementation-history/2025/fixes/gemini/GEMINI_TOOL_SANITIZATION_FIX.md) - Implementation details
+
+### Hugging Face Integration (December 23, 2025)
+Complete integration of Hugging Face capabilities including Inference API and Dataset Viewer:
+
+#### Hugging Face Datasets - Dataset Viewer API Integration ⭐ **NEW (Dec 23)**
+Access 50+ popular datasets directly from WordPress without downloading:
+
+- **[HUGGINGFACE_DATASETS_HOW_TO.md](guides/features/HUGGINGFACE_DATASETS_HOW_TO.md)** ⭐ **NEW**
+  - Complete step-by-step how-to guide with real examples
+  - Setup and configuration walkthrough
+  - All 11 dataset tools explained with expected outputs
+  - WordPress integration patterns (comments, posts, WooCommerce)
+  - Advanced patterns (chaining tools, caching, batch processing)
+  - REST API usage with cURL, JavaScript, jQuery
+  - Troubleshooting guide with solutions
+  - Best practices for production use
+  - 1,139 lines, comprehensive guide
+
+- **[huggingface-datasets-code-examples.md](examples/huggingface-datasets-code-examples.md)** ⭐ **NEW**
+  - 30+ complete, working code examples
+  - Basic PHP usage of all dataset tools
+  - AI Assistant conversation examples
+  - REST API examples (cURL, Fetch, jQuery)
+  - WordPress shortcodes and widgets
+  - WooCommerce product review sentiment analysis
+  - Complete comment moderation plugin example
+  - Copy-paste ready code snippets
+  - 962 lines, production-ready examples
+
+- **[HUGGINGFACE_DATASETS_QUICK_START.md](features/ai-providers/huggingface/HUGGINGFACE_DATASETS_QUICK_START.md)**
+  - Quick reference guide for fast access
+  - Browse datasets in admin UI
+  - AI Assistant usage examples
+  - Available tools reference
+  - Top datasets by use case
+  - Tips and troubleshooting
+
+- **[HUGGINGFACE_TOP_DATASETS.md](features/ai-providers/huggingface/HUGGINGFACE_TOP_DATASETS.md)**
+  - 50+ curated free datasets catalog
+  - Organized by category (NLP, Vision, Audio, Multimodal)
+  - Use cases and integration priority
+  - Dataset descriptions and sizes
+  - WordPress-specific applications
+
+**Dataset Tools (11 Total):**
+- `huggingface_dataset_is_valid` - Check dataset availability
+- `huggingface_dataset_get_info` - Get metadata and description
+- `huggingface_dataset_list_splits` - List train/test/validation splits
+- `huggingface_dataset_preview_rows` - Preview first N rows
+- `huggingface_dataset_get_rows` - Get paginated rows
+- `huggingface_dataset_search` - Search within dataset content
+- `huggingface_dataset_filter` - Filter with SQL-like WHERE clauses
+- `huggingface_dataset_get_statistics` - Get column statistics
+- `huggingface_dataset_get_size` - Get dataset size info
+- `huggingface_dataset_get_parquet` - Get Parquet download URLs
+- `huggingface_recommended_datasets` - Smart dataset recommendations
+
+**Key Features:**
+- Query 50+ datasets without downloading
+- Search, filter, and paginate dataset rows
+- Caching with configurable TTL (default: 1 hour)
+- Rate limiting (60 requests/hour, upgradeable)
+- WordPress integration patterns
+- AI Assistant ready
+- Admin UI for browsing datasets
+
+#### Hugging Face Inference API (December 22, 2025)
+Complete integration of Hugging Face Inference API as a provider for open-source models:
+
+- **[HUGGINGFACE_SETUP.md](features/ai-providers/huggingface/HUGGINGFACE_SETUP.md)** ⭐ **NEW**
+  - Step-by-step setup guide for Hugging Face provider
+  - API token generation and configuration
+  - Model selection guide (Llama, Mistral, Phi, Qwen, and more)
+  - Inference Endpoints setup for production workloads
+  - Troubleshooting common issues
+  - Cost optimization and best practices
+  - Comparison with other providers
+
+**Key Features:**
+- OpenAI-compatible API interface
+- Access to thousands of open-source models
+- Flexible pricing (free tier, Pro, Inference Endpoints)
+- Support for custom fine-tuned models
+- Privacy-friendly (can self-host)
+- Integrated with provider priority and fallback system
+
+### GPT-5.2 Model Support (December 16, 2025)
+Complete OpenAI GPT-5.2 model family integration with comprehensive testing and documentation:
+
+- **[CODE_REVIEW_2025-12-16.md](implementation-history/2025/code-reviews/CODE_REVIEW_2025-12-16.md)** ⭐ **NEW**
+  - Complete code review of PR #2144 (GPT-5.2 model support)
+  - 6 model variants documented: base, pro, instant, thinking, and dated versions
+  - 400K token context window analysis (2x GPT-5.1)
+  - Rate limits, pricing, and fallback chains verified
+  - 100% test coverage confirmed
+  - Security and performance analysis (A+ grades)
+  - Ready for production deployment
+
+**Key Achievements:**
+- ✅ 6 new GPT-5.2 model variants added to model config
+- ✅ 400K context window support (2x previous generation)
+- ✅ Comprehensive PHPUnit test coverage (100%)
+- ✅ CHANGELOG.md updated with complete specifications
+- ✅ README.md model table updated
+- ✅ Zero security concerns identified
+- ✅ Backward compatible implementation
+- 📊 Impact: Enhanced AI capabilities, larger document processing, better reasoning
+
+## Previous Additions (December 9, 2025)
+
+### Symfony Phase 2B: Process Integration (COMPLETE)
+Symfony Process component integration for Pro addon tools completed:
+
+- **[SYMFONY_PHASE2B_PROCESS_INTEGRATION.md](implementation-history/2025/implementations/symfony-phases/SYMFONY_PHASE2B_PROCESS_INTEGRATION.md)** ⭐ **NEW**
+  - Complete migration guide for Symfony Process integration
+  - 6 Pro tools migrated from direct exec() calls
+  - 2 services migrated (Jukebox, Video Frame Extractor)
+  - Process Service wrapper implementation details
+  - Enhanced security, timeout management, error handling
+
+- **[SYMFONY_SESSION_2025-12-09.md](implementation-history/2025/implementations/symfony-phases/SYMFONY_SESSION_2025-12-09.md)**
+  - December 9 session summary
+  - Symfony Phase 2A completion (tool validation)
+  - 10 tools migrated to Symfony Validator pattern
+
+**Key Achievements:**
+- ✅ COMPLETE: 14 exec() calls replaced with Symfony Process
+- ✅ Enhanced security with proper argument escaping
+- ✅ Configurable timeouts and graceful error handling
+- ✅ WordPress-friendly wrappers with WP_Error integration
+- 📊 Impact: Safer process execution, better error reporting, improved maintainability
+
+## Previous Updates (December 8, 2025)
+
+### Symfony Integration Analysis
+Comprehensive evaluation of Symfony framework components for WP oOS enhancement:
+
+- **[SYMFONY_INTEGRATION_EXECUTIVE_SUMMARY.md](implementation-history/2025/implementations/integrations/SYMFONY_INTEGRATION_EXECUTIVE_SUMMARY.md)** ⭐ **START HERE**
+  - Decision-maker focused overview
+  - Financial analysis: $63-84K investment, 275% ROI over 5 years
+  - Clear recommendations and next steps
+  - 14KB, quick read (~15 minutes)
+
+- **[SYMFONY_AI_INTEGRATION_ANALYSIS.md](implementation-history/2025/implementations/integrations/SYMFONY_AI_INTEGRATION_ANALYSIS.md)**
+  - Deep-dive on Symfony AI capabilities vs WP oOS features
+  - Semantic search/RAG implementation proposal
+  - Phase-based rollout plan (Q1-Q3 2026)
+  - 26KB, technical analysis
+
+- **[SYMFONY_UTILITIES_RECOMMENDATIONS.md](implementation-history/2025/implementations/integrations/SYMFONY_UTILITIES_RECOMMENDATIONS.md)**
+  - Component-by-component evaluation (8 Symfony components)
+  - Validator, Cache, Filesystem integration strategies
+  - Detailed migration plans with code examples
+  - 30KB, implementation guide
+
+**Key Findings:**
+- ✅ RECOMMENDED: Symfony Validator, Cache, Filesystem, AI Embeddings, Process
+- ❌ NOT RECOMMENDED: Full AI framework, MCP SDK replacement, Form, Console, Serializer
+- 📊 Impact: Remove 6,000-8,000 lines of code, 40-60% performance improvement
+- 💰 Investment: $63-84K over 6 months | ROI: 275% over 5 years
+
+## Previous Updates (December 6-7, 2025)
+
+### Comprehensive Gap Analysis Suite
+- **[GAP_ANALYSIS_EXECUTIVE_SUMMARY.md](implementation-history/2025/summaries/GAP_ANALYSIS_EXECUTIVE_SUMMARY.md)** - Executive overview of comprehensive gap analysis
+- **[PLUGIN_GAP_ANALYSIS.md](implementation-history/2025/summaries/PLUGIN_GAP_ANALYSIS.md)** - Full gap analysis across 9 categories (23KB, 35 gaps identified)
+- **[QUICK_WINS_GAP_FIXES.md](implementation-history/2025/summaries/QUICK_WINS_GAP_FIXES.md)** - Step-by-step quick fix implementations with code examples (22KB)
+
+**📋 Documentation Reorganization (November 18, 2025):**
+- 95+ historical documents moved to organized archive structure
+- Root directory now contains only 5 essential documents (README, CONTRIBUTING, SECURITY, CHANGELOG, BUILD)
+- All documentation preserved in [docs/archive/](archive/) with logical organization:
+  - [implementations/](archive/#implementations) - Feature implementation details
+  - [phases/](archive/#phases) - Development phase documents
+  - [fixes/](archive/#fixes) - Bug fixes and issue resolutions
+  - [features/](archive/#features) - Feature specifications
+  - [code-reviews/](archive/#code-reviews) - Historical code reviews
+  - [testing/](archive/#testing) - Test infrastructure documentation
+- **NEW (December 3, 2025):** [CONSOLIDATED_BUGS_AND_FIXES.md](implementation-history/2025/summaries/CONSOLIDATED_BUGS_AND_FIXES.md) - Comprehensive bugs and fixes report with Pro addon updates
+- **NEW (December 4, 2025):** [CODE_REVIEW_2025-12-04.md](implementation-history/2025/code-reviews/CODE_REVIEW_2025-12-04.md) - Complete code review and enhancement update
+- **NEW (December 6, 2025):** [CODE_REVIEW_2025-12-06.md](implementation-history/2025/code-reviews/CODE_REVIEW_2025-12-06.md) - Comprehensive code review with 96/100 score - security audit, quality analysis, documentation assessment
+- Consolidated report: [TESTING_AND_QUALITY_REPORT.md](guides/developer/testing/TESTING_AND_QUALITY_REPORT.md) - Complete testing and code quality analysis
+
+---
+
+## 📚 Quick Navigation
+
+### For New Users
+1. [README.md](../README.md) - Start here for overview and installation
+2. [mcp-ai-plugin-setup-checklist.md](getting-started/installation-setup/mcp-ai-plugin-setup-checklist.md) - Step-by-step setup guide
+3. [remote-client-quickstart.md](getting-started/quick-starts/remote-client-quickstart.md) - Quick start for remote clients
+4. [BEST_PRACTICES.md](guides/developer/best-practices/BEST_PRACTICES.md) - Best practices and recommendations
+
+### For Developers
+1. **[CONSOLIDATED_BUGS_AND_FIXES.md](implementation-history/2025/summaries/CONSOLIDATED_BUGS_AND_FIXES.md)** - **NEW:** Comprehensive bugs and fixes report (Pro addon, async execution, SSE streaming, code quality)
+2. **[TESTING_AND_QUALITY_REPORT.md](guides/developer/testing/TESTING_AND_QUALITY_REPORT.md)** - Complete testing and quality analysis (2,106 tests, code quality, security audit)
+3. [CODE-REVIEW-MASTER.md](guides/developer/best-practices/CODE-REVIEW-MASTER.md) - Comprehensive code review (95/100 score)
+4. [DEVELOPMENT-HISTORY.md](visual-guides/misc/DEVELOPMENT-HISTORY.md) - Consolidated development history and milestones
+5. [TECHNICAL-REFERENCE.md](reference/technical/TECHNICAL-REFERENCE.md) - Consolidated technical fixes and implementations
+6. [ACTION_ITEMS.md](implementation-history/2025/summaries/ACTION_ITEMS.md) - Prioritized development tasks
+7. [tool-reference.md](reference/tools/tool-reference.md) - Complete tool catalog
+8. [tool-grouping.md](reference/tools/tool-grouping.md) - Tool categorization system
+9. [rest-api.md](reference/api/rest-api.md) - REST API reference
+
+### For System Administrators
+1. [deployment-troubleshooting.md](getting-started/installation-setup/deployment-troubleshooting.md) - Troubleshooting guide
+2. [mcp-server-authentication.md](reference/api/mcp-server-authentication.md) - Authentication setup
+3. [tools-manager.md](guides/admin/tools/tools-manager.md) - Tools Manager admin interface guide
+4. [rate-limit-protection.md](features/performance/rate-limit-protection.md) - Rate limiting configuration
+5. [multisite-support.md](getting-started/installation-setup/multisite-support.md) - Multisite considerations
+6. [mesh-compute-pooling.md](features/federation/mesh-compute-pooling.md) - Distributed compute pooling across sites
+
+### Historical Documentation
+- **[Archive Directory](archive/README.md)** - 95+ historical documents organized by category
+  - Implementation summaries, phase documents, fix reports, features, code reviews, testing docs
+
+---
+
+## 📖 Core Documentation
+
+### 🆕 Key Reference Documents - MASTER CONSOLIDATION
+
+**🎯 START HERE - Consolidated Master Documents:**
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| **[CONSOLIDATED_BUGS_AND_FIXES.md](implementation-history/2025/summaries/CONSOLIDATED_BUGS_AND_FIXES.md)** | **⭐ MASTER:** ALL bugs, fixes, improvements (Dec 7, 2025) - Pro tools, async execution, output escaping, site creator, SSE streaming, CodeSniffer cleanup | Developers/QA |
+| **[CONSOLIDATED_SESSION_SUMMARIES.md](implementation-history/2025/summaries/CONSOLIDATED_SESSION_SUMMARIES.md)** | **⭐ MASTER:** ALL development sessions consolidated - December 2025, November 2025, archived sessions with complete work history | Developers/PM |
+| **[CODE-REVIEW-MASTER.md](guides/developer/best-practices/CODE-REVIEW-MASTER.md)** | **⭐ MASTER:** Consolidated code reviews - 96/100 score, all categories, review history | Developers/QA |
+| **[TESTING_AND_QUALITY_REPORT.md](guides/developer/testing/TESTING_AND_QUALITY_REPORT.md)** | Comprehensive testing analysis - 2,106 tests, 73.4% pass rate, code quality metrics | Developers/QA |
+
+**Individual Code Reviews (For Reference):**
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [CODE_REVIEW_2025-12-06.md](implementation-history/2025/code-reviews/CODE_REVIEW_2025-12-06.md) | Latest comprehensive review (Dec 6, 2025) - 96/100 score, 21KB analysis | Developers/QA |
+| [CODE_REVIEW_2025-12-04.md](implementation-history/2025/code-reviews/CODE_REVIEW_2025-12-04.md) | Previous review - enhancements and improvements | Developers/QA |
+| [REMAINING_ISSUES.md](implementation-history/2025/summaries/REMAINING_ISSUES.md) | Active code quality issues tracking | Developers |
+| [DEVELOPMENT-HISTORY.md](visual-guides/misc/DEVELOPMENT-HISTORY.md) | Chronological development history | Developers |
+| [TECHNICAL-REFERENCE.md](reference/technical/TECHNICAL-REFERENCE.md) | Consolidated technical documentation | Developers |
+| [CODE-REVIEW-MASTER.md](guides/developer/best-practices/CODE-REVIEW-MASTER.md) | Comprehensive code review (95/100 score) | Developers |
+
+### Getting Started
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [README.md](../README.md) | Main plugin documentation with features, installation, and usage | Everyone |
+| [mcp-ai-plugin-setup-checklist.md](getting-started/installation-setup/mcp-ai-plugin-setup-checklist.md) | Complete setup checklist for new installations | Admins |
+| [BEST_PRACTICES.md](guides/developer/best-practices/BEST_PRACTICES.md) | Recommended practices for using WP oOS | All Users |
+
+### Architecture & Design
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [AGENTIC-WORKFLOW-VISUAL-SUMMARY.md](visual-guides/workflow/AGENTIC-WORKFLOW-VISUAL-SUMMARY.md) | **NEW:** Quick visual reference showing agentic workflow flow (print-friendly diagrams) | Everyone |
+| [CURRENT-STATE-AGENTIC-WORKFLOW.md](architecture/core/CURRENT-STATE-AGENTIC-WORKFLOW.md) | **NEW:** Current state documentation showing how assistants and processing work together for agentic workflows (comprehensive guide with examples) | Everyone |
+| [agentic-workflow-architecture.md](architecture/core/agentic-workflow-architecture.md) | Detailed agentic workflow architecture, optimizations, and testing | Developers |
+| [ORCHESTRATION-LAYER-ARCHITECTURE.md](architecture/orchestration/ORCHESTRATION-LAYER-ARCHITECTURE.md) | Novel orchestration layer differentiators vs standard SSE/MCP (20KB) | Developers |
+| [ORCHESTRATION-DASHBOARD-IMPLEMENTATION.md](architecture/orchestration/ORCHESTRATION-DASHBOARD-IMPLEMENTATION.md) | Complete implementation guide with code examples and PR #852 enhancements | Developers |
+| [ORCHESTRATION-DASHBOARD-SUMMARY.md](architecture/orchestration/ORCHESTRATION-DASHBOARD-SUMMARY.md) | User-friendly feature overview, use cases, and quick start guide | Users/Admins |
+| [ORCHESTRATION-DASHBOARD-VISUAL-GUIDE.md](visual-guides/orchestration/ORCHESTRATION-DASHBOARD-VISUAL-GUIDE.md) | Visual walkthrough with UI layouts and component details | All Users |
+| [ORCHESTRATION-DASHBOARD-FINDINGS.md](architecture/orchestration/ORCHESTRATION-DASHBOARD-FINDINGS.md) | Documentation search findings and gap analysis | Developers/Admins |
+| [RESOURCE-MANAGEMENT.md](features/performance/RESOURCE-MANAGEMENT.md) | Computer-implemented resource management system | Developers |
+| [orchestration-budget-enforcement.md](architecture/orchestration/orchestration-budget-enforcement.md) | Orchestration layer budget prediction and enforcement | Developers |
+| [assistant-storage-cpt-vs-cct.md](architecture/integrations/assistant-storage-cpt-vs-cct.md) | CPT vs CCT storage architecture (20KB) | Developers |
+| [assistant-tool-shortcuts.md](getting-started/first-steps/assistant-tool-shortcuts.md) | Prompt shortcuts system | Users/Devs |
+| [base-vs-full-comparison.md](reference/technical/base-vs-full-comparison.md) | Base vs Full version comparison | Admins |
+| [BUILD-ARTIFACTS-CLARIFICATION.md](troubleshooting/common/BUILD-ARTIFACTS-CLARIFICATION.md) | Build artifacts and base vs core terminology clarification | Developers/Admins |
+| [memory-limits.md](features/memory/memory-limits.md) | Memory management and limits | Developers |
+
+### Integration Guides
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [chatkit-integration.md](guides/developer/integration/chatkit-integration.md) | ChatKit module integration | Developers |
+| [elementor-widgets.md](architecture/integrations/elementor-widgets.md) | Elementor widget documentation | Users/Devs |
+| [jet-engine-rest-routes.md](reference/api/jet-engine-rest-routes.md) | JetEngine REST API reference | Developers |
+| [jetengine-api-compatibility.md](architecture/integrations/jetengine-api-compatibility.md) | JetEngine API compatibility layer (v3.3+ support) | Developers |
+| [jukebox-integration.md](guides/developer/integration/jukebox-integration.md) | **NEW:** OpenAI Jukebox music generation integration (music with vocals, local installation) | Admins/Devs |
+
+### Remote Client Setup
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [remote-client-quickstart.md](getting-started/quick-starts/remote-client-quickstart.md) | Quick start guide for remote clients | Admins |
+| [remote-client-setup.md](getting-started/installation-setup/remote-client-setup.md) | Detailed remote client configuration (14KB) | Admins |
+| [cloudflare-tunnel-setup.md](getting-started/installation-setup/cloudflare-tunnel-setup.md) | Cloudflare Tunnel setup for exposing local AI services securely (16KB) | Admins |
+| [REMOTE_CLIENT_TESTING_SUMMARY.md](implementation-history/2025/summaries/REMOTE_CLIENT_TESTING_SUMMARY.md) | Testing results for remote clients | Developers |
+| [lm-studio-testing.md](getting-started/quick-starts/lm-studio-testing.md) | LM Studio specific testing | Developers |
+
+### Security & Authentication
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [mcp-server-authentication.md](reference/api/mcp-server-authentication.md) | Authentication methods and setup (13KB) | Admins/Devs |
+| [authentication.md](reference/api/authentication.md) | Authentication overview | Admins |
+| [rate-limit-protection.md](features/performance/rate-limit-protection.md) | Rate limiting configuration | Admins |
+| [../SECURITY.md](../SECURITY.md) | Security policies and vulnerability reporting | Everyone |
+
+### Mesh Networking
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [mesh-compute-pooling.md](features/federation/mesh-compute-pooling.md) | Mesh compute pooling for anonymous and authenticated users (22KB) | All Users |
+
+### API & Tools Reference
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [rest-api.md](reference/api/rest-api.md) | Complete REST API documentation (15KB) | Developers |
+| [tool-reference.md](reference/tools/tool-reference.md) | All 105 built-in tools catalog (24KB) | Users/Devs |
+| [tool-grouping.md](reference/tools/tool-grouping.md) | Tool categorization system (WordPress Core, Plugins, External) | Users/Admins |
+| [tools-manager.md](guides/admin/tools/tools-manager.md) | Tools Manager admin interface guide | Admins/Users |
+| [gemini-api-enhancements.md](reference/api/gemini/gemini-api-enhancements.md) | Gemini API enhancements (list_models, count_tokens, embeddings, streaming) | Developers |
+| [send-group-email-usage.md](features/tools/communication/send-group-email-usage.md) | Complete usage guide for Send Group Email tool | Users/Devs |
+| [tool-image-download.md](guides/developer/tool-development/tool-image-download.md) | Image download tool specifics | Developers |
+
+### Chat Features
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [CROSS-WIDGET-COMMUNICATION.md](guides/user/chat/CROSS-WIDGET-COMMUNICATION.md) | Load sessions between User Chat History and Chat widgets | Users/Devs |
+| [chat-history-persistence.md](guides/user/chat/chat-history-persistence.md) | Chat history persistence system | Users/Devs |
+| [chat-history-persistence-quickstart.md](getting-started/quick-starts/chat-history-persistence-quickstart.md) | Quick guide for chat persistence | Users |
+
+### Performance & Optimization
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [PERFORMANCE-OPTIMIZATION.md](features/performance/PERFORMANCE-OPTIMIZATION.md) | **NEW:** Comprehensive guide to caching system and database optimizations (Phase 1) | Developers/Admins |
+| [DYNAMIC-CONFIGURATION-FILTERS.md](guides/developer/architecture/DYNAMIC-CONFIGURATION-FILTERS.md) | WordPress filters for dynamic configuration (18 filters) | Developers |
+| [message-bundling-feature.md](guides/user/chat/message-bundling-feature.md) | Client-side message bundling optimization | Developers |
+| [high-token-tool-handling.md](features/tools/presets/high-token-tool-handling.md) | Agentic loop token management | Developers |
+| [token-counting.md](reference/technical/token-counting.md) | Token counting tool for budget management | Users/Devs |
+| [analytics-engine.md](features/analytics/analytics-engine.md) | **NEW:** Analytics Engine for trend analysis, patterns, and anomaly detection (Phase 7) | Developers/Admins |
+| [TOKEN-MANAGER-ENHANCEMENT-PLAN.md](features/analytics/TOKEN-MANAGER-ENHANCEMENT-PLAN.md) | Comprehensive enhancement plan for token usage manager (Phases 1-6) | Developers/Stakeholders |
+| [PHASE-7-ANALYTICS-PLAN.md](features/analytics/PHASE-7-ANALYTICS-PLAN.md) | **NEW:** Phase 7 plan - Advanced analytics, visualization, and cost tracking | Developers/Stakeholders |
+| [QUICK-REFERENCE-TOKEN-ENHANCEMENTS.md](features/memory/QUICK-REFERENCE-TOKEN-ENHANCEMENTS.md) | Quick reference guide for token manager enhancements (Phases 1-6) | All Users |
+| [QUICK-REFERENCE-PHASE-7.md](features/analytics/QUICK-REFERENCE-PHASE-7.md) | **NEW:** Quick reference guide for Phase 7 analytics features | All Users |
+| [job-notification-system.md](features/async-jobs/job-notification-system.md) | Real-time async job notifications | Developers |
+| [chat-performance-optimizations.md](features/chat/chat-performance-optimizations.md) | Complete performance tuning guide | Developers |
+| [tpm-limit-validation.md](features/performance/tpm-limit-validation.md) | Token-per-minute limit handling | Developers |
+| [tool-llm-sanitization.md](guides/developer/tool-development/tool-llm-sanitization.md) | Tool output sanitization | Developers |
+
+### MCP Protocol
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [mcp-endpoint.md](reference/api/mcp-endpoint.md) | MCP JSON-RPC 2.0 endpoint documentation (2024-11-05 spec) | Developers |
+| [MCP-AND-SSE.md](reference/api/MCP-AND-SSE.md) | MCP and SSE protocol details (updated for 2024-11-05) | Developers |
+| [mcp-server-authentication.md](reference/api/mcp-server-authentication.md) | Authentication methods with OAuth 2.1 enhancements (13KB) | Admins/Devs |
+| [mcp-client-configurations.md](reference/api/mcp-client-configurations.md) | Client configuration guide for MCP 2024-11-05 | Admins |
+| [ENABLE-SSE-STREAMING.md](features/streaming/ENABLE-SSE-STREAMING.md) | SSE streaming setup guide | Admins |
+
+### Troubleshooting & Support
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [deployment-troubleshooting.md](getting-started/installation-setup/deployment-troubleshooting.md) | Common deployment issues | Admins |
+| [voice-chat-troubleshooting.md](troubleshooting/chat/voice-chat-troubleshooting.md) | **NEW:** Voice chat 404 error diagnosis and fixes | All Users |
+| [console-testing.md](getting-started/first-steps/console-testing.md) | **NEW:** Browser console testing utility for chat transcripts API | Developers |
+| [CRON_TESTING_GUIDE.md](guides/developer/testing/CRON_TESTING_GUIDE.md) | **NEW:** Complete guide for testing cron jobs and verifying visibility in admin UI | All Users |
+| [php-version-compatibility.md](reference/technical/php-version-compatibility.md) | PHP version compatibility and defensive guards | Developers/Admins |
+| [multisite-support.md](getting-started/installation-setup/multisite-support.md) | Multisite configuration | Admins |
+| [REMAINING_ISSUES.md](implementation-history/2025/summaries/REMAINING_ISSUES.md) | Known minor issues | Developers |
+
+---
+
+## 🔧 Development Documentation
+
+### Code Quality & Review
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| **[GAP_ANALYSIS_EXECUTIVE_SUMMARY.md](implementation-history/2025/summaries/GAP_ANALYSIS_EXECUTIVE_SUMMARY.md)** | **NEW (Dec 6, 2025):** Executive summary of comprehensive gap analysis | Everyone |
+| **[PLUGIN_GAP_ANALYSIS.md](implementation-history/2025/summaries/PLUGIN_GAP_ANALYSIS.md)** | **NEW (Dec 6, 2025):** Full gap analysis - 365 files, 9 categories, 35 gaps identified | Developers/QA |
+| **[QUICK_WINS_GAP_FIXES.md](implementation-history/2025/summaries/QUICK_WINS_GAP_FIXES.md)** | **NEW (Dec 6, 2025):** Step-by-step quick fixes with code examples | Developers |
+| [CODE-REVIEW-MASTER.md](guides/developer/best-practices/CODE-REVIEW-MASTER.md) | **Master Code Review** - Comprehensive assessment (95/100 score, consolidates 6 reviews) | Developers |
+| [archive/](archive/README.md) | Historical code reviews (archived for reference) | Developers |
+| [SETTINGS_PAGE_CODE_REVIEW.md](implementation-history/2025/code-reviews/SETTINGS_PAGE_CODE_REVIEW.md) | Settings page architecture review (debugging-focused) | Developers |
+| [ACTION_ITEMS.md](implementation-history/2025/summaries/ACTION_ITEMS.md) | Prioritized development tasks (9KB) | Developers |
+
+### Technical Documentation
+
+| Document | Description | Audience |
+|----------|-------------|----------|
+| [OPENAI-STABILIZATION.md](features/ai-providers/openai/OPENAI-STABILIZATION.md) | OpenAI integration stability (12KB) | Developers |
+| [TRANSCRIPT_RECONSTRUCTION_FIX.md](implementation-history/2025/fixes/chat/TRANSCRIPT_RECONSTRUCTION_FIX.md) | Transcript reconstruction fix | Developers |
+
+---
+
+## 📊 Documentation Statistics
+
+### Coverage
+- **Total Documentation Files:** 51+ (46+ in docs/, 5+ in root)
+- **Total Documentation Size:** ~408KB+
+- **Main README Size:** 1,400+ lines
+- **Average Doc Size:** ~8.8KB
+
+### Categories
+- **Setup & Installation:** 4 documents
+- **Architecture & Design:** 6 documents
+- **Integration Guides:** 4 documents
+- **Security & Auth:** 4 documents
+- **API & Tools:** 4 documents
+- **Performance & Optimization:** 6 documents
+- **MCP Protocol:** 3 documents
+- **Development:** 6 documents
+- **Troubleshooting:** 4 documents
+- **Technical Details:** 2 documents
+
+### Completeness Score
+- ✅ **User Documentation:** 90% - Excellent coverage
+- ✅ **Developer Documentation:** 95% - Comprehensive
+- ✅ **API Documentation:** 85% - Very good
+- ✅ **Security Documentation:** 90% - Excellent
+- ⚠️ **Video/Visual Guides:** 0% - Opportunity for improvement
+
+---
+
+## 🎯 Documentation Recommendations
+
+### Immediate Priorities
+1. ✅ Create this documentation index (completed)
+2. ✅ Add quick reference card for common tasks (completed)
+3. [ ] Create troubleshooting flowcharts
+4. [ ] Add video walkthroughs for setup
+
+### Short-term Improvements
+1. [ ] Add more code examples to tool documentation
+2. [ ] Create architecture diagrams
+3. [ ] Expand troubleshooting scenarios
+4. [ ] Add performance tuning guide
+
+### Long-term Goals
+1. [ ] Create interactive documentation site
+2. [ ] Add video tutorials
+3. [ ] Create plugin showcase examples
+4. [ ] Build community wiki
+
+---
+
+## 📝 Contributing to Documentation
+
+### How to Update Documentation
+1. Follow the WordPress documentation standards
+2. Use clear, concise language
+3. Include code examples where appropriate
+4. Update this index when adding new documents
+5. Keep documentation synchronized with code changes
+
+### Documentation Style Guide
+- Use Markdown formatting
+- Include table of contents for documents >100 lines
+- Add "Last Updated" dates to all documents
+- Use consistent heading hierarchy
+- Include code examples in fenced blocks with language tags
+
+### Review Process
+1. Update documentation with code changes
+2. Review for accuracy and clarity
+3. Check all internal links
+4. Update documentation index
+5. Submit with pull request
+
+---
+
+## 🔗 External Resources
+
+### WordPress Development
+- [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/)
+- [WordPress Plugin Handbook](https://developer.wordpress.org/plugins/)
+- [WordPress REST API Handbook](https://developer.wordpress.org/rest-api/)
+
+### AI & MCP Resources
+- [OpenAI API Documentation](https://platform.openai.com/docs)
+- [Model Context Protocol](https://modelcontextprotocol.io/)
+- [Claude Desktop Documentation](https://docs.anthropic.com/)
+
+### Plugin Dependencies
+- [JetEngine Documentation](https://crocoblock.com/knowledge-base/jetengine/)
+- [Elementor Developer Documentation](https://developers.elementor.com/)
+- [WooCommerce Documentation](https://woocommerce.com/documentation/)
+
+---
+
+## 📞 Support & Community
+
+### Getting Help
+1. Review relevant documentation above
+2. Check [deployment-troubleshooting.md](getting-started/installation-setup/deployment-troubleshooting.md)
+3. Search existing GitHub issues
+4. Create new GitHub issue with details
+
+### Contributing
+1. Read [../CONTRIBUTING.md](../CONTRIBUTING.md)
+2. Review code quality guidelines in [CODE-REVIEW-MASTER.md](guides/developer/best-practices/CODE-REVIEW-MASTER.md)
+3. Follow security practices in [../SECURITY.md](../SECURITY.md)
+4. Submit pull requests with documentation updates
+
+---
+
+**Maintained by:** NV Digital Solutions  
+**Documentation Repository:** https://github.com/nvdigitalsolutions/mcp-ai-wpoos  
+**License:** GPLv3 or later
